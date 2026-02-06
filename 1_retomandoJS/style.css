@@ -1,0 +1,123 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #175e34, #111827);
+    padding: 40px;
+    color: #f9fafb;
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    margin-bottom: 24px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* Formulário */
+.form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Input */
+input {
+    width: 40%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid #217834;
+    outline: none;
+    background-color: #0f1c13;
+    color: #f9fafb;
+    transition: 0.25s ease;
+}
+
+input::placeholder {
+    color: #9ca3af;
+}
+
+input:focus {
+    border-color: #36c764;
+    box-shadow: 0 0 0 3px rgba(22, 54, 31, 0.2);
+}
+
+/* Botão principal */
+button {
+    padding: 12px 16px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #3ed96a, #46e573);
+    color: #ffffff;
+    font-weight: 500;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.2s;
+}
+
+button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(99, 241, 113, 0.35);
+    opacity: 0.95;
+}
+
+/* Lista */
+.listcss {
+    display: flex;
+    justify-content: center;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 30px;
+    width: 100%;
+}
+
+/* Item da lista */
+li {
+    background: #9fe7ae;
+    width: 575px;
+    padding: 12px 14px;
+    margin: 0 auto 12px auto;
+    border-radius: 12px;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+    color: #111827;
+    transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+li:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+}
+
+/* Botões dentro do li */
+li button {
+    background: linear-gradient(135deg, #12c876, #1bab6f);
+    padding: 6px 12px;
+    font-size: 12px;
+    border-radius: 8px;
+}
+
+li button:hover {
+    opacity: 0.9;
+}
+
+/* Empurra os botões para a direita */
+li button:first-of-type {
+    margin-left: auto;
+}
+
+/* Item concluído */
+.done {
+    text-decoration: line-through;
+    opacity: 0.55;
+}
